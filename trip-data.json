@@ -1,0 +1,3295 @@
+{
+  "$schema": "./schemas/trip-data.schema.json",
+  "schemaVersion": "2.0-lite",
+  "config": {
+    "schemaVersion": "1.0.0",
+    "modules": {
+      "flights": true,
+      "overview": true,
+      "itinerary": true,
+      "todo": true,
+      "driving": true,
+      "ledger": true
+    },
+    "language": "zh-CN",
+    "persistence": {
+      "mode": "local"
+    }
+  },
+  "metadata": {
+    "tripId": "nz-2027-02-roadtrip",
+    "title": "新西兰南岛北岛自驾 13 天 · 2027",
+    "language": "zh-CN",
+    "timeZone": "Pacific/Auckland",
+    "assets": {
+      "routeMaps": [
+        "assets/maps/templates/template-05-river-highland.webp"
+      ]
+    }
+  },
+  "trip": {
+    "status": "draft",
+    "startDate": "2027-02-04",
+    "endDate": "2027-02-16",
+    "dayCount": 13,
+    "nightCountAway": 12,
+    "countries": [
+      {
+        "code": "NZ",
+        "name": "New Zealand",
+        "nameZh": "新西兰",
+        "nameEn": "New Zealand"
+      }
+    ],
+    "primaryDestinationCountries": [
+      "NZ"
+    ],
+    "primaryDestinationName": "新西兰",
+    "citiesAndAreas": [
+      "基督城",
+      "凯库拉",
+      "特卡波湖",
+      "库克山",
+      "瓦纳卡",
+      "箭镇",
+      "皇后镇",
+      "奥克兰",
+      "霍比特人村",
+      "罗托鲁瓦",
+      "怀托摩"
+    ],
+    "routeSummary": "武汉 → 广州 → 基督城 → 凯库拉 → 特卡波湖 → 库克山 → 瓦纳卡 → 箭镇 → 皇后镇 → 奥克兰 → 霍比特人村 → 罗托鲁瓦 → 怀托摩 → 奥克兰 → 广州 → 武汉",
+    "groupSize": null
+  },
+  "flightJourneys": [
+    {
+      "id": "j-out",
+      "title": "武汉 → 基督城（广州中转）"
+    },
+    {
+      "id": "j-zqn-akl",
+      "title": "皇后镇 → 奥克兰"
+    },
+    {
+      "id": "j-back",
+      "title": "奥克兰 → 武汉（广州中转）"
+    }
+  ],
+  "flights": [
+    {
+      "id": "f-cz3347",
+      "journeyId": "j-out",
+      "sequence": 1,
+      "airline": {
+        "name": "China Southern Airlines",
+        "nameZh": "中国南方航空"
+      },
+      "flightNumber": "CZ3347",
+      "departure": {
+        "airportCode": "WUH",
+        "airportName": "武汉天河国际机场 T3",
+        "city": "武汉",
+        "date": "2027-02-03",
+        "time": "19:30",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "CAN",
+        "airportName": "广州白云国际机场 T2",
+        "city": "广州",
+        "date": "2027-02-03",
+        "time": "21:30",
+        "utcOffset": "+08:00"
+      }
+    },
+    {
+      "id": "f-cz617",
+      "journeyId": "j-out",
+      "sequence": 2,
+      "airline": {
+        "name": "China Southern Airlines",
+        "nameZh": "中国南方航空"
+      },
+      "flightNumber": "CZ617",
+      "connectionFromPrevious": {
+        "airportCode": "CAN",
+        "plannedDurationText": "中转 3 小时 20 分"
+      },
+      "departure": {
+        "airportCode": "CAN",
+        "airportName": "广州白云国际机场 T2",
+        "city": "广州",
+        "date": "2027-02-04",
+        "time": "00:50",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "CHC",
+        "airportName": "基督城克赖斯特彻奇国际机场",
+        "city": "基督城",
+        "date": "2027-02-04",
+        "time": "17:20",
+        "utcOffset": "+13:00"
+      }
+    },
+    {
+      "id": "f-nz628",
+      "journeyId": "j-zqn-akl",
+      "sequence": 1,
+      "airline": {
+        "name": "Air New Zealand",
+        "nameZh": "新西兰航空"
+      },
+      "flightNumber": "NZ628",
+      "departure": {
+        "airportCode": "ZQN",
+        "airportName": "皇后镇机场",
+        "city": "皇后镇",
+        "date": "2027-02-11",
+        "time": "20:30",
+        "utcOffset": "+13:00"
+      },
+      "arrival": {
+        "airportCode": "AKL",
+        "airportName": "奥克兰国际机场 D",
+        "city": "奥克兰",
+        "date": "2027-02-11",
+        "time": "22:20",
+        "utcOffset": "+13:00"
+      }
+    },
+    {
+      "id": "f-akl-can",
+      "journeyId": "j-back",
+      "sequence": 1,
+      "airline": {
+        "name": "待补充",
+        "nameZh": "航空公司待补充"
+      },
+      "flightNumber": "待补充",
+      "departure": {
+        "airportCode": "AKL",
+        "airportName": "奥克兰国际机场",
+        "city": "奥克兰",
+        "date": "2027-02-16",
+        "time": "10:00",
+        "utcOffset": "+13:00"
+      },
+      "arrival": {
+        "airportCode": "CAN",
+        "airportName": "广州白云国际机场 T2",
+        "city": "广州",
+        "date": "2027-02-16",
+        "time": "16:20",
+        "utcOffset": "+08:00"
+      }
+    },
+    {
+      "id": "f-can-wuh",
+      "journeyId": "j-back",
+      "sequence": 2,
+      "airline": {
+        "name": "待补充",
+        "nameZh": "航空公司待补充"
+      },
+      "flightNumber": "待补充",
+      "connectionFromPrevious": {
+        "airportCode": "CAN",
+        "plannedDurationText": "中转 3 小时 10 分"
+      },
+      "departure": {
+        "airportCode": "CAN",
+        "airportName": "广州白云国际机场 T2",
+        "city": "广州",
+        "date": "2027-02-16",
+        "time": "19:30",
+        "utcOffset": "+08:00"
+      },
+      "arrival": {
+        "airportCode": "WUH",
+        "airportName": "武汉天河国际机场",
+        "city": "武汉",
+        "date": "2027-02-16",
+        "time": "21:10",
+        "utcOffset": "+08:00"
+      }
+    }
+  ],
+  "accommodations": [
+    {
+      "id": "stay-chc",
+      "name": "基督城酒店（名称待补充）",
+      "address": "454A Wilsons Road North, 克赖斯特彻奇, 坎特伯雷 8011, 新西兰",
+      "checkIn": "2027-02-04",
+      "checkOut": "2027-02-06",
+      "nights": 2,
+      "cityOrArea": "基督城"
+    },
+    {
+      "id": "stay-tekapo",
+      "name": "民宿 Peppers",
+      "address": "待补充",
+      "checkIn": "2027-02-06",
+      "checkOut": "2027-02-07",
+      "nights": 1,
+      "cityOrArea": "特卡波湖"
+    },
+    {
+      "id": "stay-wanaka",
+      "name": "33A Old Station Avenue atCheckIn",
+      "address": "33A Old Station Avenue atCheckIn, Wānaka, 奥塔戈 9305, 新西兰",
+      "checkIn": "2027-02-07",
+      "checkOut": "2027-02-10",
+      "nights": 3,
+      "cityOrArea": "瓦纳卡"
+    },
+    {
+      "id": "stay-queenstown",
+      "name": "4 Florence Close B",
+      "address": "4 Florence Close B, 皇后镇, 奥塔戈 9300, 新西兰",
+      "checkIn": "2027-02-10",
+      "checkOut": "2027-02-11",
+      "nights": 1,
+      "cityOrArea": "皇后镇"
+    },
+    {
+      "id": "stay-akl-1",
+      "name": "奥克兰民宿",
+      "address": "Puriri Avenue, 奥克兰, 奥克兰 1051, 新西兰",
+      "checkIn": "2027-02-11",
+      "checkOut": "2027-02-12",
+      "nights": 1,
+      "cityOrArea": "奥克兰"
+    },
+    {
+      "id": "stay-rotorua",
+      "name": "罗托鲁瓦民宿",
+      "address": "6 Konene Street, 罗托鲁瓦, Bay of Plenty Region 3015, 新西兰",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-14",
+      "nights": 2,
+      "cityOrArea": "罗托鲁瓦"
+    },
+    {
+      "id": "stay-akl-2",
+      "name": "奥克兰民宿",
+      "address": "9 Mulgan Street, 奥克兰, 奥克兰 0600, 新西兰",
+      "checkIn": "2027-02-14",
+      "checkOut": "2027-02-16",
+      "nights": 2,
+      "cityOrArea": "奥克兰"
+    }
+  ],
+  "groundTransport": {
+    "rentalCar": {
+      "company": "租车公司待补充",
+      "rentalPeriodDays": 7,
+      "vehicle": {
+        "example": "车型待补充",
+        "class": "车辆等级待补充"
+      },
+      "unlimitedKilometers": false,
+      "price": {
+        "currency": "NZD",
+        "payAtCounter": 0
+      },
+      "insurance": [
+        "建议含玻璃 / 轮胎险或购买全险（具体保障范围待补充）",
+        "异地还车费计入比价（基督城取车、皇后镇还车）"
+      ],
+      "pickup": {
+        "date": "2027-02-04",
+        "time": "18:30",
+        "location": "基督城克赖斯特彻奇国际机场取车点",
+        "address": "Christchurch International Airport, 基督城, 新西兰",
+        "utcOffset": "+13:00"
+      },
+      "dropoff": {
+        "date": "2027-02-11",
+        "time": "18:00",
+        "timeZoneLabel": "新西兰时间 NZDT（UTC+13）",
+        "vehicleReturnPoint": "皇后镇机场还车点",
+        "deadlineWarning": "18:00 前完成还车，随后办理值机；20:30 起飞",
+        "recommendedArrivalTime": "17:30",
+        "utcOffset": "+13:00"
+      }
+    },
+    "rentalChecklist": [
+      "租金、保险与押金金额待补充，取车时核对柜台账单",
+      "取车时绕车拍照，记录划痕、玻璃与轮胎状况",
+      "确认异地还车（基督城取、皇后镇还）费用已含在订单内",
+      "第二段租车：2/11 23:00 奥克兰机场取车，预定号码 4217328，2/16 07:00 前机场还车",
+      "还车前加满油，保留加油小票",
+      "确认还车点位置与截止时间，预留值机时间"
+    ],
+    "drivingNotes": [
+      "右舵左行：前三天刻意念“靠左”，转弯先看右；切勿疲劳驾驶",
+      "限速：高速公路 100 km/h，穿过城镇 50 km/h；测速与流动警拍常见",
+      "单边桥（1-Lane Bridge）按箭头方向一方先行；环岛让右侧来车；红灯不可左转",
+      "南岛山路多弯，Lindis Pass / Crown Range 慢车主动让道（Pull-over）",
+      "每 2 小时进休息区停车；当天车程尽量不超过 3 小时",
+      "加油多为自助刷卡（Z / BP / Mobil），南岛小镇加油站稀疏，低于半箱就加",
+      "夏季紫外线极强：防晒霜、墨镜、帽子必备；山区天气多变，徒步前查 DOC 官网",
+      "紧急电话 111；租车公司道路救援电话存手机；Google Maps 提前离线缓存"
+    ],
+    "drivingReferenceLinks": [
+      {
+        "label": "NZTA 新西兰自驾交通规则",
+        "url": "https://www.nzta.govt.nz/traffic-and-safety/"
+      },
+      {
+        "label": "新西兰环保部 DOC 步道与天气",
+        "url": "https://www.doc.govt.nz/"
+      }
+    ],
+    "plannedRoadLegs": [],
+    "publicTransitAndRail": []
+  },
+  "days": [
+    {
+      "day": 1,
+      "date": "2027-02-04",
+      "title": "抵达基督城 · 机场取车",
+      "locations": [
+        "基督城"
+      ],
+      "schedule": [
+        {
+          "id": "d1-1",
+          "time": "17:20",
+          "type": "flight",
+          "text": "CZ617 抵达基督城克赖斯特彻奇国际机场，办理入境、提取行李"
+        },
+        {
+          "id": "d1-2",
+          "time": "18:30",
+          "type": "drive",
+          "text": "基督城机场取车（租车公司、车型待补充），先适应右舵左行",
+          "placeIds": [
+            "chc-airport"
+          ]
+        },
+        {
+          "id": "d1-3",
+          "time": "19:00",
+          "type": "drive",
+          "text": "自驾前往酒店：454A Wilsons Road North, 克赖斯特彻奇, 坎特伯雷 8011（车程约 15 分钟）",
+          "placeIds": [
+            "chc-airport",
+            "chc"
+          ]
+        },
+        {
+          "id": "d1-4",
+          "time": "19:30",
+          "type": "check-in",
+          "text": "入住基督城酒店（酒店名称与预订确认号待补充），倒时差、早休息",
+          "placeIds": [
+            "chc"
+          ]
+        }
+      ],
+      "notes": [
+        "2 月为新西兰盛夏，日均 18–26℃，昼长夜短，日落约 20:45。"
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2027-02-05",
+      "title": "凯库拉观鲸一日往返",
+      "locations": [
+        "基督城",
+        "凯库拉",
+        "基督城"
+      ],
+      "schedule": [
+        {
+          "id": "d2-1",
+          "time": "10:45",
+          "type": "drive",
+          "text": "建议 11:00 前从基督城出发，全程约 180 km，车程 2.5–3 h",
+          "placeIds": [
+            "chc",
+            "kaikoura"
+          ]
+        },
+        {
+          "id": "d2-2",
+          "time": "13:30",
+          "type": "attraction",
+          "text": "Whale Watch Kaikoura 报到：The Whaleway Station, Whaleway Road, Kaikoura，电子票无需打印，到店出示换票",
+          "placeIds": [
+            "kaikoura"
+          ],
+          "ticketIds": [
+            "t-whale"
+          ]
+        },
+        {
+          "id": "d2-3",
+          "time": "14:00",
+          "type": "attraction",
+          "text": "出海观鲸，时长约 3–3.5 h",
+          "placeIds": [
+            "kaikoura"
+          ],
+          "ticketIds": [
+            "t-whale"
+          ]
+        },
+        {
+          "id": "d2-4",
+          "time": "17:00",
+          "type": "drive",
+          "text": "预计 17:00 结束，自驾约 3 h 返回基督城",
+          "placeIds": [
+            "kaikoura",
+            "chc"
+          ]
+        },
+        {
+          "id": "d2-5",
+          "time": "20:00",
+          "type": "check-in",
+          "text": "返回基督城酒店休息：454A Wilsons Road North",
+          "placeIds": [
+            "chc"
+          ]
+        }
+      ],
+      "notes": [
+        "海上风大，建议带防风外套；观鲸受天气影响，出发前留意门店通知。"
+      ]
+    },
+    {
+      "day": 3,
+      "date": "2027-02-06",
+      "title": "基督城 → 特卡波湖 · 湖畔与观星",
+      "locations": [
+        "基督城",
+        "杰拉尔丁",
+        "特卡波湖"
+      ],
+      "schedule": [
+        {
+          "id": "d3-1",
+          "time": "09:00",
+          "type": "drive",
+          "text": "基督城出发，全程 220–230 km，车程约 3 h",
+          "placeIds": [
+            "chc",
+            "geraldine"
+          ]
+        },
+        {
+          "id": "d3-2",
+          "time": "11:30",
+          "type": "restaurant",
+          "text": "杰拉尔丁（Geraldine）或费尔利（Fairlie）小镇午餐 + 咖啡",
+          "placeIds": [
+            "geraldine"
+          ]
+        },
+        {
+          "id": "d3-3",
+          "time": "13:00",
+          "type": "attraction",
+          "text": "好牧羊人教堂 Church of the Good Shepherd + 牧羊犬雕像，湖畔经典机位",
+          "placeIds": [
+            "tekapo"
+          ]
+        },
+        {
+          "id": "d3-4",
+          "time": "16:00",
+          "type": "attraction",
+          "text": "约翰山天文台观景，山顶 Astro Café 咖啡俯瞰全湖与日落",
+          "placeIds": [
+            "tekapo"
+          ]
+        },
+        {
+          "id": "d3-5",
+          "time": "18:00",
+          "type": "restaurant",
+          "text": "晚餐 TLV Restaurant & Bar（待预定）",
+          "placeIds": [
+            "tekapo"
+          ],
+          "ticketIds": [
+            "t-tlv"
+          ]
+        },
+        {
+          "id": "d3-6",
+          "time": "21:00",
+          "type": "attraction",
+          "text": "麦肯奇暗夜保护区观星——世界级暗空，肉眼可见银河（可报约翰山观星团）",
+          "placeIds": [
+            "tekapo"
+          ]
+        },
+        {
+          "id": "d3-7",
+          "time": "22:30",
+          "type": "check-in",
+          "text": "入住特卡波民宿 Peppers（地址待补充）",
+          "placeIds": [
+            "tekapo"
+          ]
+        }
+      ],
+      "notes": [
+        "特卡波民宿 Peppers 的详细地址与预订确认号待补充。"
+      ]
+    },
+    {
+      "day": 4,
+      "date": "2027-02-07",
+      "title": "特卡波湖 → 普卡基湖 → 库克山 → 瓦纳卡",
+      "locations": [
+        "特卡波湖",
+        "普卡基湖",
+        "库克山",
+        "瓦纳卡"
+      ],
+      "schedule": [
+        {
+          "id": "d4-1",
+          "time": "09:30",
+          "type": "drive",
+          "text": "特卡波湖出发，自驾约 30 min",
+          "placeIds": [
+            "tekapo",
+            "pukaki"
+          ]
+        },
+        {
+          "id": "d4-2",
+          "time": "10:00",
+          "type": "attraction",
+          "text": "Lake Pukaki 牛奶蓝冰川湖，Peters Lookout 视野最佳；在游客中心 Mount Cook Alpine Salmon 品尝三文鱼",
+          "placeIds": [
+            "pukaki"
+          ]
+        },
+        {
+          "id": "d4-3",
+          "time": "13:00",
+          "type": "attraction",
+          "text": "抵达库克山村庄",
+          "placeIds": [
+            "pukaki",
+            "mt-cook"
+          ]
+        },
+        {
+          "id": "d4-4",
+          "time": "13:15",
+          "type": "hike",
+          "text": "胡克山谷步道 Hooker Valley Track：10 km 往返、约 3 h，途经三座吊桥，终点冰川湖，正面看库克山",
+          "placeIds": [
+            "mt-cook"
+          ]
+        },
+        {
+          "id": "d4-5",
+          "time": "16:00",
+          "type": "drive",
+          "text": "库克山停车场出发，约 3 h，19:00 抵达瓦纳卡",
+          "placeIds": [
+            "mt-cook",
+            "wanaka"
+          ]
+        },
+        {
+          "id": "d4-6",
+          "time": "19:30",
+          "type": "check-in",
+          "text": "入住瓦纳卡：33A Old Station Avenue atCheckIn, Wānaka, 奥塔戈 9305",
+          "placeIds": [
+            "wanaka"
+          ]
+        }
+      ],
+      "notes": [
+        "胡克山谷步道为碎石路，穿徒步鞋；山区天气多变，出发前查 DOC 步道状态。"
+      ]
+    },
+    {
+      "day": 5,
+      "date": "2027-02-08",
+      "title": "瓦纳卡 U-Fly 飞行体验 · 孤独的树",
+      "locations": [
+        "瓦纳卡"
+      ],
+      "schedule": [
+        {
+          "id": "d5-1",
+          "time": "09:00",
+          "type": "note",
+          "text": "同行人宇崽 9:00 前往峡湾，14:00 汇合后一同前往孤独的树"
+        },
+        {
+          "id": "d5-2",
+          "time": "09:00",
+          "type": "drive",
+          "text": "三位好友出发前往 U-Fly：6 Spitfire Lane, RD2, Wanaka Airport 9382",
+          "placeIds": [
+            "wanaka",
+            "wanaka-airport"
+          ]
+        },
+        {
+          "id": "d5-3",
+          "time": "10:00",
+          "type": "attraction",
+          "text": "肖zy 飞行体验 1 h",
+          "placeIds": [
+            "wanaka-airport"
+          ],
+          "ticketIds": [
+            "t-ufly"
+          ]
+        },
+        {
+          "id": "d5-4",
+          "time": "11:00",
+          "type": "attraction",
+          "text": "舒ty 飞行体验 30 min",
+          "placeIds": [
+            "wanaka-airport"
+          ],
+          "ticketIds": [
+            "t-ufly"
+          ]
+        },
+        {
+          "id": "d5-5",
+          "time": "12:30",
+          "type": "attraction",
+          "text": "吴xf 飞行体验 1 h，预计 14:00 结束",
+          "placeIds": [
+            "wanaka-airport"
+          ],
+          "ticketIds": [
+            "t-ufly"
+          ]
+        },
+        {
+          "id": "d5-6",
+          "time": "14:30",
+          "type": "attraction",
+          "text": "瓦纳卡湖畔：湖中孤独的树 That Wanaka Tree，可划皮划艇或逛湖边小店",
+          "placeIds": [
+            "wanaka-airport",
+            "wanaka-tree"
+          ]
+        },
+        {
+          "id": "d5-7",
+          "time": "17:30",
+          "type": "restaurant",
+          "text": "晚餐 Wanaka Kika（Booking Reference: 59019025）",
+          "placeIds": [
+            "wanaka"
+          ],
+          "ticketIds": [
+            "t-kika"
+          ]
+        },
+        {
+          "id": "d5-8",
+          "time": "20:00",
+          "type": "return",
+          "text": "返回瓦纳卡住宿：33A Old Station Avenue atCheckIn",
+          "placeIds": [
+            "wanaka"
+          ]
+        }
+      ],
+      "notes": [
+        "飞行体验受天气影响，建议提前与 U-Fly 确认到场时间。"
+      ]
+    },
+    {
+      "day": 6,
+      "date": "2027-02-09",
+      "title": "瓦纳卡 → 箭镇 → 皇后镇快闪逛街 → 瓦纳卡",
+      "locations": [
+        "瓦纳卡",
+        "箭镇",
+        "皇后镇"
+      ],
+      "schedule": [
+        {
+          "id": "d6-1",
+          "time": "09:00",
+          "type": "drive",
+          "text": "瓦纳卡出发前往箭镇，车程约 1 h",
+          "placeIds": [
+            "wanaka",
+            "arrowtown"
+          ]
+        },
+        {
+          "id": "d6-2",
+          "time": "10:00",
+          "type": "walk",
+          "text": "白金汉街 Buckingham Street、华人淘金村落遗址 Chinese Settlement、箭河边散步（《魔戒》取景地之一）",
+          "placeIds": [
+            "arrowtown"
+          ]
+        },
+        {
+          "id": "d6-3",
+          "time": "11:00",
+          "type": "attraction",
+          "text": "想体验淘金可在湖区博物馆 Lakes District Museum 旁租淘金盘，再到箭河边淘金",
+          "placeIds": [
+            "arrowtown"
+          ]
+        },
+        {
+          "id": "d6-4",
+          "time": "12:00",
+          "type": "restaurant",
+          "text": "箭镇或皇后镇午餐 + 咖啡",
+          "placeIds": [
+            "arrowtown"
+          ]
+        },
+        {
+          "id": "d6-5",
+          "time": "13:00",
+          "type": "attraction",
+          "text": "皇后镇“快闪式”逛街购物（店铺营业时间 9:00/10:00–17:00）",
+          "placeIds": [
+            "arrowtown",
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d6-6",
+          "time": "16:30",
+          "type": "drive",
+          "text": "返回瓦纳卡，车程约 1 h",
+          "placeIds": [
+            "queenstown",
+            "wanaka"
+          ]
+        },
+        {
+          "id": "d6-7",
+          "time": "18:00",
+          "type": "return",
+          "text": "抵达瓦纳卡住宿休息：33A Old Station Avenue atCheckIn",
+          "placeIds": [
+            "wanaka"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "date": "2027-02-10",
+      "title": "皇后镇 citywalk · Skyline 缆车与 Luge",
+      "locations": [
+        "皇后镇"
+      ],
+      "schedule": [
+        {
+          "id": "d7-1",
+          "time": "09:30",
+          "type": "walk",
+          "text": "皇后镇 citywalk：起点 Southern Discoveries 游客中心 → 瓦卡蒂普湖 → 皇后镇花园 → 圣彼得教堂 → 镇中心主街",
+          "placeIds": [
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d7-2",
+          "time": "10:00",
+          "type": "attraction",
+          "text": "第 1 站 莫尔大道 The Mall 与海滩街 Beach Street：Patagonia、Lululemon、Kathmandu、Macpac 等户外品牌，Canada Goose、Moncler、Rolex 等奢侈品",
+          "placeIds": [
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d7-3",
+          "time": "11:30",
+          "type": "attraction",
+          "text": "第 2 站 Camp Street 特色小店，必逛伴手礼店 Remarkable Gifts",
+          "placeIds": [
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d7-4",
+          "time": "13:00",
+          "type": "restaurant",
+          "text": "第 3 站 美食甜品：Fergburger 汉堡与甜甜圈、Cookie Time 现烤曲奇",
+          "placeIds": [
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d7-5",
+          "time": "16:00",
+          "type": "attraction",
+          "text": "Skyline 缆车 + Luge 滑板车：Skyline Gondola Base, 53 Brecon St, Queenstown",
+          "placeIds": [
+            "queenstown",
+            "skyline"
+          ],
+          "ticketIds": [
+            "t-skyline"
+          ]
+        },
+        {
+          "id": "d7-6",
+          "time": "18:30",
+          "type": "check-in",
+          "text": "入住皇后镇：4 Florence Close B, 皇后镇, 奥塔戈 9300",
+          "placeIds": [
+            "queenstown"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 8,
+      "date": "2027-02-11",
+      "title": "喷射快艇 + 鲨鱼船 · 飞奥克兰",
+      "locations": [
+        "皇后镇",
+        "奥克兰"
+      ],
+      "schedule": [
+        {
+          "id": "d8-1",
+          "time": "09:30",
+          "type": "drive",
+          "text": "前往 Shotover Jet（Selfdrive：Shotover Jet Beach, 3 Arthurs Point Road, Arthurs Point）",
+          "placeIds": [
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d8-2",
+          "time": "10:00",
+          "type": "attraction",
+          "text": "Shotover Jet 喷射快艇（Booking REF: 580978）",
+          "placeIds": [
+            "queenstown"
+          ],
+          "ticketIds": [
+            "t-shotover"
+          ]
+        },
+        {
+          "id": "d8-3",
+          "time": "11:30",
+          "type": "drive",
+          "text": "返回皇后镇市区，午餐并取行李",
+          "placeIds": [
+            "queenstown"
+          ]
+        },
+        {
+          "id": "d8-4",
+          "time": "13:15",
+          "type": "attraction",
+          "text": "鲨鱼船 Hydro Attack：Beach Street, Queenstown（Booking REF: 38567）",
+          "placeIds": [
+            "queenstown"
+          ],
+          "ticketIds": [
+            "t-shark"
+          ]
+        },
+        {
+          "id": "d8-5",
+          "time": "18:00",
+          "type": "check-out",
+          "text": "到达皇后镇机场，还车并办理行李托运",
+          "placeIds": [
+            "queenstown",
+            "zqn"
+          ]
+        },
+        {
+          "id": "d8-6",
+          "time": "20:30",
+          "type": "flight",
+          "text": "NZ628 皇后镇机场 → 奥克兰国际机场 D，22:20 抵达（新西兰航空）"
+        },
+        {
+          "id": "d8-7",
+          "time": "23:00",
+          "type": "drive",
+          "text": "奥克兰机场取车（预定号码：4217328）"
+        },
+        {
+          "id": "d8-8",
+          "time": "23:40",
+          "type": "check-in",
+          "text": "回奥克兰民宿：Puriri Avenue, 奥克兰 1051"
+        }
+      ],
+      "notes": [
+        "当天从南岛切换到北岛，注意时区相同（NZDT，UTC+13），但取车、民宿入住时间较晚。"
+      ]
+    },
+    {
+      "day": 9,
+      "date": "2027-02-12",
+      "title": "奥克兰快闪购物 · 霍比特人村",
+      "locations": [
+        "奥克兰",
+        "玛塔玛塔",
+        "罗托鲁瓦"
+      ],
+      "schedule": [
+        {
+          "id": "d9-1",
+          "time": "09:30",
+          "type": "walk",
+          "text": "奥克兰 CBD 经典购物线：皇后街 Queen Street（Dior、Prada、Gucci、Nike、Mecca 等）",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d9-2",
+          "time": "11:30",
+          "type": "attraction",
+          "text": "Britomart / Commercial Bay：新西兰设计师品牌与餐饮，可就地快速午餐",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d9-3",
+          "time": "13:30",
+          "type": "drive",
+          "text": "13:30–14:00 必须返回停车场取车，预留 2 h 车程与缓冲时间",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d9-4",
+          "time": "16:30",
+          "type": "attraction",
+          "text": "霍比特人村：501 Buckland Road, Hinuera, Matamata 3472，16:50 开始，体验时长 2.5 h",
+          "placeIds": [
+            "akl",
+            "hobbiton"
+          ],
+          "ticketIds": [
+            "t-hobbiton"
+          ]
+        },
+        {
+          "id": "d9-5",
+          "time": "20:00",
+          "type": "drive",
+          "text": "前往罗托鲁瓦民宿：6 Konene Street, 罗托鲁瓦, Bay of Plenty 3015",
+          "placeIds": [
+            "hobbiton",
+            "rotorua"
+          ]
+        },
+        {
+          "id": "d9-6",
+          "time": "21:00",
+          "type": "check-in",
+          "text": "入住罗托鲁瓦民宿",
+          "placeIds": [
+            "rotorua"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 10,
+      "date": "2027-02-13",
+      "title": "罗托鲁瓦 · 地热公园与温泉",
+      "locations": [
+        "罗托鲁瓦",
+        "怀奥塔普"
+      ],
+      "schedule": [
+        {
+          "id": "d10-1",
+          "time": "09:00",
+          "type": "drive",
+          "text": "民宿出发，9:30 前到达 Lady Knox Geyser（诺克斯夫人间歇泉）",
+          "placeIds": [
+            "rotorua",
+            "waiotapu"
+          ]
+        },
+        {
+          "id": "d10-2",
+          "time": "10:15",
+          "type": "attraction",
+          "text": "诺克斯夫人间歇泉喷发（每天 10:15 一场）",
+          "placeIds": [
+            "waiotapu"
+          ]
+        },
+        {
+          "id": "d10-3",
+          "time": "10:30",
+          "type": "attraction",
+          "text": "返回主园区 Wai-O-Tapu Thermal Wonderland（201 Waiotapu Loop Road, Rotorua），驾车 2–5 min，凭票进入步道游览",
+          "placeIds": [
+            "waiotapu"
+          ],
+          "ticketIds": [
+            "t-waiotapu"
+          ]
+        },
+        {
+          "id": "d10-4",
+          "time": "12:30",
+          "type": "restaurant",
+          "text": "午餐，下午悠闲散步",
+          "placeIds": [
+            "waiotapu"
+          ]
+        },
+        {
+          "id": "d10-5",
+          "time": "14:30",
+          "type": "attraction",
+          "text": "Polynesian Spa 波利尼西亚地热温泉",
+          "placeIds": [
+            "waiotapu",
+            "rotorua"
+          ],
+          "ticketIds": [
+            "t-polynesian"
+          ]
+        },
+        {
+          "id": "d10-6",
+          "time": "17:00",
+          "type": "restaurant",
+          "text": "晚餐后返回罗托鲁瓦民宿：6 Konene Street",
+          "placeIds": [
+            "rotorua"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 11,
+      "date": "2027-02-14",
+      "title": "蓝泉 · 怀托摩萤火虫洞 · 返回奥克兰",
+      "locations": [
+        "罗托鲁瓦",
+        "蓝泉",
+        "怀托摩",
+        "奥克兰"
+      ],
+      "schedule": [
+        {
+          "id": "d11-1",
+          "time": "08:30",
+          "type": "drive",
+          "text": "罗托鲁瓦出发，自驾 1–1.5 h 到蓝泉",
+          "placeIds": [
+            "rotorua",
+            "blue-spring"
+          ]
+        },
+        {
+          "id": "d11-2",
+          "time": "09:45",
+          "type": "walk",
+          "text": "蓝泉 Blue Spring, Leslie Road, Putāruru 3483：想走全程走怀霍入口 Whakamaru，时间紧直奔精华蓝泉入口 Leslie Road",
+          "placeIds": [
+            "blue-spring"
+          ]
+        },
+        {
+          "id": "d11-3",
+          "time": "11:00",
+          "type": "restaurant",
+          "text": "午餐（11:00–11:30）"
+        },
+        {
+          "id": "d11-4",
+          "time": "13:00",
+          "type": "drive",
+          "text": "必须出发前往萤火虫洞，车程约 1.5 h",
+          "placeIds": [
+            "blue-spring",
+            "waitomo"
+          ]
+        },
+        {
+          "id": "d11-5",
+          "time": "14:55",
+          "type": "attraction",
+          "text": "Spellbound Glowworm and Cave Tour 报到（334 Boddies Road, Waitomo Caves 3981），15:15 入场，体验 1.5 h",
+          "placeIds": [
+            "waitomo"
+          ],
+          "ticketIds": [
+            "t-glowworm"
+          ]
+        },
+        {
+          "id": "d11-6",
+          "time": "17:00",
+          "type": "restaurant",
+          "text": "晚餐",
+          "placeIds": [
+            "waitomo"
+          ]
+        },
+        {
+          "id": "d11-7",
+          "time": "17:30",
+          "type": "drive",
+          "text": "返回奥克兰，车程 3 h，预计 22:00 抵达",
+          "placeIds": [
+            "waitomo",
+            "akl"
+          ]
+        },
+        {
+          "id": "d11-8",
+          "time": "22:00",
+          "type": "check-in",
+          "text": "奥克兰民宿：9 Mulgan Street, 奥克兰 0600",
+          "placeIds": [
+            "akl"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 12,
+      "date": "2027-02-15",
+      "title": "奥克兰一日 citywalk 与从容扫街",
+      "locations": [
+        "奥克兰"
+      ],
+      "schedule": [
+        {
+          "id": "d12-1",
+          "time": "09:30",
+          "type": "walk",
+          "text": "上午 Citywalk：Albert Park → 奥克兰美术馆 → Sky Tower 天空塔",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d12-2",
+          "time": "12:00",
+          "type": "restaurant",
+          "text": "午餐",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d12-3",
+          "time": "13:30",
+          "type": "attraction",
+          "text": "下午一站式购物：Westfield Newmarket（超 220 家店，含新西兰唯一 David Jones 百货），周边 Teed Street、Osborne Street 有本地设计师精品店与咖啡馆",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d12-4",
+          "time": "16:30",
+          "type": "attraction",
+          "text": "伴手礼采购：Manuka 蜂蜜、羊毛制品、Whittaker's 巧克力（Ponsonby / Newmarket）",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d12-5",
+          "time": "18:30",
+          "type": "restaurant",
+          "text": "晚餐推荐：Viaduct Harbour 维亚达克港 bar Albert，拍照与夜景绝佳",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d12-6",
+          "time": "21:00",
+          "type": "return",
+          "text": "返回奥克兰民宿：9 Mulgan Street",
+          "placeIds": [
+            "akl"
+          ]
+        }
+      ]
+    },
+    {
+      "day": 13,
+      "date": "2027-02-16",
+      "title": "奥克兰 → 广州 → 武汉",
+      "locations": [
+        "奥克兰",
+        "广州",
+        "武汉"
+      ],
+      "schedule": [
+        {
+          "id": "d13-1",
+          "time": "06:00",
+          "type": "drive",
+          "text": "7:00 前到奥克兰机场还车",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d13-2",
+          "time": "07:00",
+          "type": "check-in",
+          "text": "7:00 前办理值机与托运（国际航班建议提前 3 小时抵达国际航站楼）",
+          "placeIds": [
+            "akl"
+          ]
+        },
+        {
+          "id": "d13-3",
+          "time": "10:00",
+          "type": "flight",
+          "text": "奥克兰国际机场 → 广州白云国际机场 T2，16:20 抵达（航班号待补充）"
+        },
+        {
+          "id": "d13-4",
+          "time": "16:20",
+          "type": "transfer",
+          "text": "广州白云机场 T2 转机、办理入境手续"
+        },
+        {
+          "id": "d13-5",
+          "time": "19:30",
+          "type": "flight",
+          "text": "广州白云机场 → 武汉天河国际机场，21:10 抵达（航班号待补充）"
+        }
+      ],
+      "notes": [
+        "退税：购物满 NZ$700 可在海关盖章后于机场柜台办理 GST 退税，保留小票与商品。"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "chc-airport",
+      "name": "基督城机场",
+      "nameZh": "Christchurch Airport",
+      "cityOrArea": "基督城",
+      "address": "Christchurch International Airport, 基督城, 新西兰"
+    },
+    {
+      "id": "chc",
+      "name": "基督城",
+      "nameZh": "Christchurch",
+      "cityOrArea": "坎特伯雷",
+      "address": "454A Wilsons Road North, 克赖斯特彻奇, 坎特伯雷 8011"
+    },
+    {
+      "id": "kaikoura",
+      "name": "凯库拉",
+      "nameZh": "Kaikoura",
+      "cityOrArea": "坎特伯雷",
+      "address": "The Whaleway Station, Whaleway Road, Kaikoura"
+    },
+    {
+      "id": "tekapo",
+      "name": "特卡波湖",
+      "nameZh": "Lake Tekapo",
+      "cityOrArea": "麦肯奇地区",
+      "address": "Lake Tekapo, Canterbury"
+    },
+    {
+      "id": "mt-cook",
+      "name": "库克山",
+      "nameZh": "Mount Cook",
+      "cityOrArea": "奥拉基/库克山国家公园",
+      "address": "Hooker Valley Track, Mount Cook"
+    },
+    {
+      "id": "wanaka",
+      "name": "瓦纳卡",
+      "nameZh": "Wanaka",
+      "cityOrArea": "奥塔戈",
+      "address": "33A Old Station Avenue, Wānaka 9305"
+    },
+    {
+      "id": "arrowtown",
+      "name": "箭镇",
+      "nameZh": "Arrowtown",
+      "cityOrArea": "奥塔戈",
+      "address": "Buckingham Street, Arrowtown"
+    },
+    {
+      "id": "queenstown",
+      "name": "皇后镇",
+      "nameZh": "Queenstown",
+      "cityOrArea": "奥塔戈",
+      "address": "Queenstown Town Centre"
+    },
+    {
+      "id": "zqn",
+      "name": "皇后镇机场",
+      "nameZh": "Queenstown Airport",
+      "cityOrArea": "皇后镇",
+      "address": "Queenstown Airport, 皇后镇"
+    },
+    {
+      "id": "akl",
+      "name": "奥克兰",
+      "nameZh": "Auckland",
+      "cityOrArea": "奥克兰",
+      "address": "Queen Street, Auckland CBD"
+    },
+    {
+      "id": "hobbiton",
+      "name": "霍比特人村",
+      "nameZh": "Hobbiton",
+      "cityOrArea": "玛塔玛塔",
+      "address": "501 Buckland Road, Hinuera, Matamata 3472"
+    },
+    {
+      "id": "rotorua",
+      "name": "罗托鲁瓦",
+      "nameZh": "Rotorua",
+      "cityOrArea": "丰盛湾",
+      "address": "6 Konene Street, Rotorua 3015"
+    },
+    {
+      "id": "waiotapu",
+      "name": "怀奥塔普地热公园",
+      "nameZh": "Wai-O-Tapu",
+      "cityOrArea": "罗托鲁瓦",
+      "address": "201 Waiotapu Loop Road, Rotorua"
+    },
+    {
+      "id": "blue-spring",
+      "name": "蓝泉",
+      "nameZh": "Blue Spring",
+      "cityOrArea": "Putaruru",
+      "address": "Blue Spring, Leslie Road, Putāruru 3483"
+    },
+    {
+      "id": "waitomo",
+      "name": "怀托摩萤火虫洞",
+      "nameZh": "Waitomo Caves",
+      "cityOrArea": "怀卡托",
+      "address": "334 Boddies Road, Waitomo Caves 3981"
+    },
+    {
+      "id": "wanaka-airport",
+      "name": "瓦纳卡机场",
+      "nameZh": "Wanaka Airport",
+      "cityOrArea": "瓦纳卡",
+      "address": "6 Spitfire Lane, RD2, Wanaka Airport 9382"
+    },
+    {
+      "id": "wanaka-tree",
+      "name": "孤独的树",
+      "nameZh": "That Wanaka Tree",
+      "cityOrArea": "瓦纳卡湖畔",
+      "address": "That Wanaka Tree, Lake Wanaka"
+    },
+    {
+      "id": "skyline",
+      "name": "天空缆车",
+      "nameZh": "Skyline Queenstown",
+      "cityOrArea": "皇后镇",
+      "address": "53 Brecon St, Queenstown"
+    },
+    {
+      "id": "geraldine",
+      "name": "杰拉尔丁",
+      "nameZh": "Geraldine",
+      "cityOrArea": "坎特伯雷",
+      "address": "Geraldine, Canterbury"
+    },
+    {
+      "id": "pukaki",
+      "name": "普卡基湖",
+      "nameZh": "Lake Pukaki",
+      "cityOrArea": "麦肯奇地区",
+      "address": "Lake Pukaki, Canterbury"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "r-kika",
+      "name": "Kika",
+      "nameZh": "Wanaka Kika",
+      "cityOrArea": "瓦纳卡",
+      "address": "Wanaka, New Zealand"
+    },
+    {
+      "id": "r-tlv",
+      "name": "TLV Restaurant & Bar",
+      "nameZh": "TLV Restaurant & Bar",
+      "cityOrArea": "特卡波湖",
+      "address": "Lake Tekapo"
+    },
+    {
+      "id": "r-fergburger",
+      "name": "Fergburger",
+      "nameZh": "Fergburger",
+      "cityOrArea": "皇后镇",
+      "address": "42 Shotover Street, Queenstown"
+    },
+    {
+      "id": "r-baralbert",
+      "name": "bar Albert",
+      "nameZh": "bar Albert",
+      "cityOrArea": "奥克兰",
+      "address": "Viaduct Harbour, Auckland"
+    }
+  ],
+  "bookingsAndTickets": [
+    {
+      "id": "b-kika",
+      "name": "Wanaka Kika 晚餐",
+      "reference": "59019025",
+      "date": "2027-02-08"
+    },
+    {
+      "id": "b-shotover",
+      "name": "Shotover Jet 喷射快艇",
+      "reference": "580978",
+      "date": "2027-02-11"
+    },
+    {
+      "id": "b-shark",
+      "name": "Hydro Attack 鲨鱼船",
+      "reference": "38567",
+      "date": "2027-02-11"
+    },
+    {
+      "id": "b-akl-rental",
+      "name": "奥克兰机场租车",
+      "reference": "4217328",
+      "date": "2027-02-11"
+    }
+  ],
+  "ticketPlanning": {
+    "statusStorage": "local",
+    "statusStorageNote": "门票状态默认只保存在当前浏览器。",
+    "items": [
+      {
+        "id": "t-whale",
+        "day": 2,
+        "name": "凯库拉观鲸 Whale Watch Kaikoura",
+        "requirement": "advance-required",
+        "purchaseStatus": "purchased",
+        "guidance": "电子票无需打印，到店出示换票；13:30 报到，观鲸约 3–3.5 h",
+        "officialUrl": "https://www.whalewatch.co.nz/"
+      },
+      {
+        "id": "t-tlv",
+        "day": 3,
+        "name": "TLV Restaurant & Bar 晚餐",
+        "requirement": "needs-confirmation",
+        "guidance": "待预定，Day3 特卡波湖晚餐"
+      },
+      {
+        "id": "t-ufly",
+        "day": 5,
+        "name": "U-Fly 瓦纳卡飞行体验",
+        "requirement": "advance-required",
+        "guidance": "6 Spitfire Lane, RD2, Wanaka Airport 9382；9:00 出发，10:00 起分批飞行",
+        "officialUrl": "https://www.u-flywanaka.co.nz/"
+      },
+      {
+        "id": "t-kika",
+        "day": 5,
+        "name": "Wanaka Kika 晚餐",
+        "requirement": "advance-recommended",
+        "purchaseStatus": "purchased",
+        "guidance": "Booking Reference: 59019025；17:30 晚餐"
+      },
+      {
+        "id": "t-skyline",
+        "day": 7,
+        "name": "Skyline 缆车 + Luge 滑板车",
+        "requirement": "advance-recommended",
+        "guidance": "Skyline Gondola Base, 53 Brecon St, Queenstown；16:00 场次",
+        "officialUrl": "https://www.skyline.co.nz/queenstown/"
+      },
+      {
+        "id": "t-shotover",
+        "day": 8,
+        "name": "Shotover Jet 喷射快艇",
+        "requirement": "advance-required",
+        "purchaseStatus": "purchased",
+        "guidance": "Booking REF: 580978；Selfdrive: Shotover Jet Beach, 3 Arthurs Point Road, Arthurs Point",
+        "officialUrl": "https://www.shotoverjet.com/"
+      },
+      {
+        "id": "t-shark",
+        "day": 8,
+        "name": "Hydro Attack 鲨鱼船",
+        "requirement": "advance-required",
+        "purchaseStatus": "purchased",
+        "guidance": "Booking REF: 38567；Hydro Attack, Beach Street, Queenstown；13:15",
+        "officialUrl": "https://hydroattack.co.nz/"
+      },
+      {
+        "id": "t-hobbiton",
+        "day": 9,
+        "name": "霍比特人村 Hobbiton",
+        "requirement": "advance-required",
+        "guidance": "501 Buckland Road, Hinuera, Matamata 3472；16:30 前到达，16:50 开始，体验 2.5 h",
+        "officialUrl": "https://www.hobbitontours.com/"
+      },
+      {
+        "id": "t-waiotapu",
+        "day": 10,
+        "name": "Wai-O-Tapu 地热公园",
+        "requirement": "advance-recommended",
+        "guidance": "201 Waiotapu Loop Road, Rotorua；凭票进入步道，间歇泉每天 10:15 一场",
+        "officialUrl": "https://www.waiotapu.co.nz/"
+      },
+      {
+        "id": "t-polynesian",
+        "day": 10,
+        "name": "Polynesian Spa 地热温泉",
+        "requirement": "advance-recommended",
+        "guidance": "罗托鲁瓦 Polynesian Spa，下午泡温泉",
+        "officialUrl": "https://www.polynesianspa.co.nz/"
+      },
+      {
+        "id": "t-glowworm",
+        "day": 11,
+        "name": "Spellbound 怀托摩萤火虫洞",
+        "requirement": "advance-required",
+        "guidance": "334 Boddies Road, Waitomo Caves 3981；14:55 报到，15:15 入场，时长 1.5 h",
+        "officialUrl": "https://www.glowworm.co.nz/"
+      }
+    ]
+  },
+  "preTrip": {
+    "packingItems": [
+      {
+        "id": "todo-nzeta",
+        "text": "NZeTA 电子旅行许可：官网或 App 申请，至少提前 72 小时（约 NZ$17–23 + 国际游客保护税）",
+        "completed": false
+      },
+      {
+        "id": "todo-license",
+        "text": "驾照英文翻译件：NZTA 认可机构（如 AA 翻译）",
+        "completed": false
+      },
+      {
+        "id": "todo-insurance",
+        "text": "租车选含玻璃 / 轮胎险或购买全险，异地还车费计入比价",
+        "completed": false
+      },
+      {
+        "id": "todo-sim",
+        "text": "电话卡：One NZ / Spark 机场购买，或开通国内漫游 + eSIM",
+        "completed": false
+      },
+      {
+        "id": "todo-tlv",
+        "text": "预定 TLV Restaurant & Bar（Day3 特卡波湖晚餐）",
+        "completed": false
+      },
+      {
+        "id": "todo-rental-info",
+        "text": "补充租车公司、车型、租金与保险明细（当前资料待补充）",
+        "completed": false
+      },
+      {
+        "id": "todo-flight-no",
+        "text": "补充 2/16 奥克兰 → 广州 → 武汉 两段航班号",
+        "completed": false
+      }
+    ],
+    "preparationsExplicitlyMentioned": [
+      "NZeTA 电子旅行许可",
+      "驾照英文翻译件",
+      "租车全险与异地还车费",
+      "电话卡 / eSIM"
+    ],
+    "missingNote": "回程两段航班号、租车公司与车型租金、特卡波民宿地址待补充。"
+  },
+  "mapLinks": {
+    "providedGoogleMapsLinks": [],
+    "note": "",
+    "cityLevelNavigationDisabled": false,
+    "navigationPolicy": {
+      "noNavigationTypes": [
+        "flight",
+        "note",
+        "rest"
+      ],
+      "selfNavigationTypes": [
+        "drive",
+        "return",
+        "transfer",
+        "check-in",
+        "check-out",
+        "restaurant",
+        "attraction",
+        "walk",
+        "hike"
+      ]
+    },
+    "navigationPlaces": []
+  },
+  "issuesAndUncertainties": [
+    {
+      "id": "issue-flight-back",
+      "scope": "flights",
+      "text": "2027-02-16 奥克兰→广州、广州→武汉两段航班号资料中缺失，页面标注为待补充。"
+    },
+    {
+      "id": "issue-rental",
+      "scope": "driving",
+      "text": "租车公司、车型、租金、保险明细未提供；页面按“待补充”显示。"
+    },
+    {
+      "id": "issue-stay-tekapo",
+      "scope": "days",
+      "text": "特卡波湖民宿 Peppers 无详细地址与确认号。"
+    },
+    {
+      "id": "issue-ticket-pdf",
+      "scope": "itinerary",
+      "text": "未提供门票 PDF，门票信息按行程文字说明展示。"
+    }
+  ],
+  "map": {
+    "schemaVersion": "1.0-lite",
+    "mapMode": "template-auto",
+    "templateId": "auto",
+    "defaultRegionId": "nz",
+    "disclaimer": "本图仅表达地点的相对方位与路线顺序，不代表真实比例或精确地理边界。",
+    "regions": [
+      {
+        "id": "nz",
+        "label": "新西兰",
+        "countryCode": "NZ",
+        "title": "新西兰 · 南岛北岛自驾路线",
+        "description": "南岛环线 + 北岛中部，共 13 天自驾行程示意图"
+      }
+    ],
+    "places": [
+      {
+        "id": "chc-airport",
+        "name": "基督城机场",
+        "nameZh": "Christchurch Airport",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Christchurch Airport, New Zealand",
+        "geo": {
+          "lat": -43.4894,
+          "lng": 172.5322
+        }
+      },
+      {
+        "id": "chc",
+        "name": "基督城",
+        "nameZh": "Christchurch",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Christchurch, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -43.5321,
+          "lng": 172.6362
+        }
+      },
+      {
+        "id": "kaikoura",
+        "name": "凯库拉",
+        "nameZh": "Kaikoura",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Kaikoura, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -42.4008,
+          "lng": 173.6814
+        }
+      },
+      {
+        "id": "geraldine",
+        "name": "杰拉尔丁",
+        "nameZh": "Geraldine",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Geraldine, Canterbury, New Zealand",
+        "geo": {
+          "lat": -44.0927,
+          "lng": 171.2447
+        }
+      },
+      {
+        "id": "tekapo",
+        "name": "特卡波湖",
+        "nameZh": "Lake Tekapo",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Lake Tekapo, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -44.0049,
+          "lng": 170.4787
+        }
+      },
+      {
+        "id": "pukaki",
+        "name": "普卡基湖",
+        "nameZh": "Lake Pukaki",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Lake Pukaki, New Zealand",
+        "geo": {
+          "lat": -44.1936,
+          "lng": 170.1375
+        }
+      },
+      {
+        "id": "mt-cook",
+        "name": "库克山",
+        "nameZh": "Mount Cook",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Mount Cook, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -43.734,
+          "lng": 170.095
+        }
+      },
+      {
+        "id": "wanaka",
+        "name": "瓦纳卡",
+        "nameZh": "Wanaka",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Wanaka, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -44.6943,
+          "lng": 169.141
+        }
+      },
+      {
+        "id": "wanaka-airport",
+        "name": "瓦纳卡机场",
+        "nameZh": "Wanaka Airport",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Wanaka Airport, New Zealand",
+        "geo": {
+          "lat": -44.7225,
+          "lng": 169.246
+        }
+      },
+      {
+        "id": "wanaka-tree",
+        "name": "孤独的树",
+        "nameZh": "That Wanaka Tree",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "That Wanaka Tree, Wanaka, New Zealand",
+        "geo": {
+          "lat": -44.699,
+          "lng": 169.13
+        }
+      },
+      {
+        "id": "arrowtown",
+        "name": "箭镇",
+        "nameZh": "Arrowtown",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Arrowtown, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -44.9391,
+          "lng": 168.833
+        }
+      },
+      {
+        "id": "queenstown",
+        "name": "皇后镇",
+        "nameZh": "Queenstown",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Queenstown, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -45.0312,
+          "lng": 168.6626
+        }
+      },
+      {
+        "id": "skyline",
+        "name": "天空缆车",
+        "nameZh": "Skyline",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Skyline Queenstown, 53 Brecon St",
+        "geo": {
+          "lat": -45.03,
+          "lng": 168.657
+        }
+      },
+      {
+        "id": "zqn",
+        "name": "皇后镇机场",
+        "nameZh": "Queenstown Airport",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Queenstown Airport, New Zealand",
+        "geo": {
+          "lat": -45.0211,
+          "lng": 168.7392
+        }
+      },
+      {
+        "id": "akl",
+        "name": "奥克兰",
+        "nameZh": "Auckland",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Auckland, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -36.8485,
+          "lng": 174.7633
+        }
+      },
+      {
+        "id": "hobbiton",
+        "name": "霍比特人村",
+        "nameZh": "Hobbiton",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Hobbiton Movie Set, Matamata",
+        "overview": true,
+        "geo": {
+          "lat": -37.8721,
+          "lng": 175.6828
+        }
+      },
+      {
+        "id": "rotorua",
+        "name": "罗托鲁瓦",
+        "nameZh": "Rotorua",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Rotorua, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -38.1368,
+          "lng": 176.2497
+        }
+      },
+      {
+        "id": "waiotapu",
+        "name": "怀奥塔普",
+        "nameZh": "Wai-O-Tapu",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Wai-O-Tapu Thermal Wonderland, Rotorua",
+        "geo": {
+          "lat": -38.359,
+          "lng": 176.369
+        }
+      },
+      {
+        "id": "blue-spring",
+        "name": "蓝泉",
+        "nameZh": "Blue Spring",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Blue Spring, Leslie Road, Putaruru",
+        "geo": {
+          "lat": -38.033,
+          "lng": 175.783
+        }
+      },
+      {
+        "id": "waitomo",
+        "name": "怀托摩",
+        "nameZh": "Waitomo",
+        "countryCode": "NZ",
+        "mapRegionId": "nz",
+        "query": "Waitomo Caves, New Zealand",
+        "overview": true,
+        "geo": {
+          "lat": -38.261,
+          "lng": 175.099
+        }
+      }
+    ],
+    "routes": [
+      {
+        "day": 1,
+        "placeIds": [
+          "chc-airport",
+          "chc"
+        ]
+      },
+      {
+        "day": 2,
+        "placeIds": [
+          "chc",
+          "kaikoura"
+        ]
+      },
+      {
+        "day": 3,
+        "placeIds": [
+          "chc",
+          "geraldine",
+          "tekapo"
+        ]
+      },
+      {
+        "day": 4,
+        "placeIds": [
+          "tekapo",
+          "pukaki",
+          "mt-cook",
+          "wanaka"
+        ]
+      },
+      {
+        "day": 5,
+        "placeIds": [
+          "wanaka",
+          "wanaka-airport",
+          "wanaka-tree"
+        ]
+      },
+      {
+        "day": 6,
+        "placeIds": [
+          "wanaka",
+          "arrowtown",
+          "queenstown"
+        ]
+      },
+      {
+        "day": 7,
+        "placeIds": [
+          "queenstown",
+          "skyline"
+        ]
+      },
+      {
+        "day": 8,
+        "placeIds": [
+          "queenstown",
+          "zqn"
+        ]
+      },
+      {
+        "day": 9,
+        "placeIds": [
+          "akl",
+          "hobbiton",
+          "rotorua"
+        ]
+      },
+      {
+        "day": 10,
+        "placeIds": [
+          "rotorua",
+          "waiotapu"
+        ]
+      },
+      {
+        "day": 11,
+        "placeIds": [
+          "rotorua",
+          "blue-spring",
+          "waitomo",
+          "akl"
+        ]
+      }
+    ],
+    "dailyRoutes": [
+      {
+        "day": 1,
+        "placeIds": [
+          "chc-airport",
+          "chc"
+        ],
+        "scheduleItems": [
+          [
+            "d1-3"
+          ]
+        ]
+      },
+      {
+        "day": 2,
+        "placeIds": [
+          "chc",
+          "kaikoura"
+        ],
+        "scheduleItems": [
+          [
+            "d2-1"
+          ]
+        ]
+      },
+      {
+        "day": 3,
+        "placeIds": [
+          "chc",
+          "geraldine",
+          "tekapo"
+        ],
+        "scheduleItems": [
+          [
+            "d3-1"
+          ],
+          [
+            "d3-1"
+          ]
+        ]
+      },
+      {
+        "day": 4,
+        "placeIds": [
+          "tekapo",
+          "pukaki",
+          "mt-cook",
+          "wanaka"
+        ],
+        "scheduleItems": [
+          [
+            "d4-1"
+          ],
+          [
+            "d4-3"
+          ],
+          [
+            "d4-5"
+          ]
+        ]
+      },
+      {
+        "day": 5,
+        "placeIds": [
+          "wanaka",
+          "wanaka-airport",
+          "wanaka-tree"
+        ],
+        "scheduleItems": [
+          [
+            "d5-2"
+          ],
+          [
+            "d5-6"
+          ]
+        ]
+      },
+      {
+        "day": 6,
+        "placeIds": [
+          "wanaka",
+          "arrowtown",
+          "queenstown"
+        ],
+        "scheduleItems": [
+          [
+            "d6-1"
+          ],
+          [
+            "d6-5"
+          ]
+        ]
+      },
+      {
+        "day": 7,
+        "placeIds": [
+          "queenstown",
+          "skyline"
+        ],
+        "scheduleItems": [
+          [
+            "d7-5"
+          ]
+        ]
+      },
+      {
+        "day": 8,
+        "placeIds": [
+          "queenstown",
+          "zqn"
+        ],
+        "scheduleItems": [
+          [
+            "d8-5"
+          ]
+        ]
+      },
+      {
+        "day": 9,
+        "placeIds": [
+          "akl",
+          "hobbiton",
+          "rotorua"
+        ],
+        "scheduleItems": [
+          [
+            "d9-3"
+          ],
+          [
+            "d9-5"
+          ]
+        ]
+      },
+      {
+        "day": 10,
+        "placeIds": [
+          "rotorua",
+          "waiotapu"
+        ],
+        "scheduleItems": [
+          [
+            "d10-1"
+          ]
+        ]
+      },
+      {
+        "day": 11,
+        "placeIds": [
+          "rotorua",
+          "blue-spring",
+          "waitomo",
+          "akl"
+        ],
+        "scheduleItems": [
+          [
+            "d11-1"
+          ],
+          [
+            "d11-4"
+          ],
+          [
+            "d11-7"
+          ]
+        ]
+      }
+    ]
+  },
+  "routeMap": {
+    "defaultRegionId": "nz",
+    "regions": [
+      {
+        "id": "nz",
+        "label": "新西兰",
+        "countryCode": "NZ",
+        "scope": "template-schematic",
+        "mapMode": "frozen-template",
+        "templateId": "river-highland",
+        "mapModeReason": "separated-clusters-or-long-jump",
+        "mapModeMetrics": {
+          "placeCount": 20,
+          "geoPlaceCount": 20,
+          "widthKm": 632.6,
+          "heightKm": 908.28,
+          "spanKm": 1043.62,
+          "averageNearestKm": 33.65,
+          "components": 2,
+          "largestLegKm": 159.83,
+          "jumpRatio": 3.77
+        },
+        "days": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "canvas": {
+          "width": 1448,
+          "height": 1086
+        },
+        "projection": {
+          "type": "relative-schematic",
+          "bounds": null
+        },
+        "baseImage": "assets/maps/templates/template-05-river-highland.webp",
+        "title": "新西兰 · 南岛北岛自驾路线",
+        "ariaLabel": "新西兰模板化旅行路线示意图，共11天",
+        "description": "南岛环线 + 北岛中部，共 13 天自驾行程示意图",
+        "disclaimer": "本图仅表达地点的相对方位与路线顺序，不代表真实比例或精确地理边界。",
+        "heading": {
+          "text": "新西兰",
+          "x": 33,
+          "y": 105,
+          "size": 40
+        },
+        "legend": {
+          "x": 35,
+          "y": 168,
+          "gap": 43
+        },
+        "annotations": [],
+        "routes": [
+          {
+            "day": 1,
+            "color": "#397dc1",
+            "placeIds": [
+              "chc-airport",
+              "chc"
+            ],
+            "paths": [
+              "M868.74 687.43 C889.3 701.3 904.5 719.7 913.44 741.5"
+            ],
+            "overviewPaths": [
+              "M868.74 687.43 C889.3 701.3 904.5 719.7 913.44 741.5"
+            ]
+          },
+          {
+            "day": 2,
+            "color": "#e77e22",
+            "placeIds": [
+              "chc",
+              "kaikoura"
+            ],
+            "paths": [
+              "M913.44 741.5 C932.3 708.2 940.6 672.5 937.93 636.48"
+            ],
+            "overviewPaths": [
+              "M913.44 741.5 C932.3 708.2 940.6 672.5 937.93 636.48"
+            ]
+          },
+          {
+            "day": 3,
+            "color": "#618344",
+            "placeIds": [
+              "chc",
+              "geraldine",
+              "tekapo"
+            ],
+            "paths": [
+              "M913.44 741.5 C891.8 754.6 868.3 760.7 844.42 759.59 C834.0 736.6 818.2 718.3 798 705.68"
+            ],
+            "overviewPaths": [
+              "M913.44 741.5 C870.6 740.9 831.4 728.7 798 705.68"
+            ]
+          },
+          {
+            "day": 4,
+            "color": "#209aaa",
+            "placeIds": [
+              "tekapo",
+              "pukaki",
+              "mt-cook",
+              "wanaka"
+            ],
+            "paths": [
+              "M798 705.68 C783.9 729.8 777.4 755.8 778.91 782.2 C758.3 768.3 743.2 749.9 734.3 728.14 C683.6 725.1 636.1 736.1 594.65 760.37"
+            ],
+            "overviewPaths": [
+              "M798 705.68 C774.1 706.9 752.4 714.6 734.3 728.14 C690.0 753.1 642.6 764.0 594.65 760.37"
+            ]
+          },
+          {
+            "day": 5,
+            "color": "#8865a5",
+            "placeIds": [
+              "wanaka",
+              "wanaka-airport",
+              "wanaka-tree"
+            ],
+            "paths": [
+              "M594.65 760.37 C656.8 775.4 709.9 806.0 750.86 850.42 C732.5 804.5 703.2 767.3 664.6 740.86"
+            ],
+            "overviewPaths": [
+              "M594.65 760.37 C616.5 746.7 640.3 740.1 664.6 740.86"
+            ]
+          },
+          {
+            "day": 6,
+            "color": "#df6185",
+            "placeIds": [
+              "wanaka",
+              "arrowtown",
+              "queenstown"
+            ],
+            "paths": [
+              "M594.65 760.37 C614.3 803.3 643.9 837.5 681.94 861 C656.9 868.4 631.8 868.4 608.24 861"
+            ],
+            "overviewPaths": [
+              "M594.65 760.37 C614.3 803.3 643.9 837.5 681.94 861 C656.9 868.4 631.8 868.4 608.24 861"
+            ]
+          },
+          {
+            "day": 7,
+            "color": "#397dc1",
+            "placeIds": [
+              "queenstown",
+              "skyline"
+            ],
+            "paths": [
+              "M608.24 861 C636.7 828.9 671.6 807.1 710.78 796.84"
+            ],
+            "overviewPaths": [
+              "M608.24 861 C636.7 828.9 671.6 807.1 710.78 796.84"
+            ]
+          },
+          {
+            "day": 8,
+            "color": "#e77e22",
+            "placeIds": [
+              "queenstown",
+              "zqn"
+            ],
+            "paths": [
+              "M608.24 861 C625.3 844.7 636.5 825.1 641.39 803.38"
+            ],
+            "overviewPaths": [
+              "M608.24 861 C625.3 844.7 636.5 825.1 641.39 803.38"
+            ]
+          },
+          {
+            "day": 9,
+            "color": "#618344",
+            "placeIds": [
+              "akl",
+              "hobbiton",
+              "rotorua"
+            ],
+            "paths": [
+              "M994.29 214.29 C1001.5 238.7 1001.5 263.2 994.35 286.18 C1036.6 312.2 1082.5 324.7 1129.34 323"
+            ],
+            "overviewPaths": [
+              "M994.29 214.29 C1001.5 238.7 1001.5 263.2 994.35 286.18 C1036.6 312.2 1082.5 324.7 1129.34 323"
+            ]
+          },
+          {
+            "day": 10,
+            "color": "#209aaa",
+            "placeIds": [
+              "rotorua",
+              "waiotapu"
+            ],
+            "paths": [
+              "M1129.34 323 C1107.3 335.5 1090.4 353.0 1079.68 374.37"
+            ],
+            "overviewPaths": [
+              "M1129.34 323 C1107.3 335.5 1090.4 353.0 1079.68 374.37"
+            ]
+          },
+          {
+            "day": 11,
+            "color": "#8865a5",
+            "placeIds": [
+              "rotorua",
+              "blue-spring",
+              "waitomo",
+              "akl"
+            ],
+            "paths": [
+              "M1129.34 323 C1104.0 323.9 1080.4 317.9 1059.99 305.37 C1037.5 317.3 1020.1 334.3 1008.65 355.47 C989.6 308.9 984.8 260.9 994.29 214.29"
+            ],
+            "overviewPaths": [
+              "M1129.34 323 C1072.6 299.5 1026.6 262.6 994.29 214.29"
+            ]
+          }
+        ],
+        "places": [
+          {
+            "id": "chc-airport",
+            "x": 868.74,
+            "y": 687.43,
+            "color": "#397dc1",
+            "tx": 836.74,
+            "ty": 655.43,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "基督城机场 /",
+              "Christchurch Airport"
+            ],
+            "query": "Christchurch Airport, New Zealand",
+            "geo": {
+              "lat": -43.4894,
+              "lng": 172.5322
+            },
+            "days": [
+              1
+            ]
+          },
+          {
+            "id": "chc",
+            "x": 913.44,
+            "y": 741.5,
+            "color": "#397dc1",
+            "tx": 991.44,
+            "ty": 679.5,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "基督城 /",
+              "Christchurch"
+            ],
+            "query": "Christchurch, New Zealand",
+            "geo": {
+              "lat": -43.5321,
+              "lng": 172.6362
+            },
+            "days": [
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "kaikoura",
+            "x": 937.93,
+            "y": 636.48,
+            "color": "#e77e22",
+            "tx": 1015.93,
+            "ty": 574.48,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "凯库拉 /",
+              "Kaikoura"
+            ],
+            "query": "Kaikoura, New Zealand",
+            "geo": {
+              "lat": -42.4008,
+              "lng": 173.6814
+            },
+            "days": [
+              2
+            ]
+          },
+          {
+            "id": "geraldine",
+            "x": 844.42,
+            "y": 759.59,
+            "color": "#618344",
+            "tx": 982.42,
+            "ty": 861.59,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "杰拉尔丁 /",
+              "Geraldine"
+            ],
+            "query": "Geraldine, Canterbury, New Zealand",
+            "geo": {
+              "lat": -44.0927,
+              "lng": 171.2447
+            },
+            "days": [
+              3
+            ]
+          },
+          {
+            "id": "tekapo",
+            "x": 798,
+            "y": 705.68,
+            "color": "#618344",
+            "tx": 766,
+            "ty": 673.68,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "特卡波湖 /",
+              "Lake Tekapo"
+            ],
+            "query": "Lake Tekapo, New Zealand",
+            "geo": {
+              "lat": -44.0049,
+              "lng": 170.4787
+            },
+            "days": [
+              3,
+              4
+            ]
+          },
+          {
+            "id": "pukaki",
+            "x": 778.91,
+            "y": 782.2,
+            "color": "#209aaa",
+            "tx": 810.91,
+            "ty": 832.2,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "普卡基湖 /",
+              "Lake Pukaki"
+            ],
+            "query": "Lake Pukaki, New Zealand",
+            "geo": {
+              "lat": -44.1936,
+              "lng": 170.1375
+            },
+            "days": [
+              4
+            ]
+          },
+          {
+            "id": "mt-cook",
+            "x": 734.3,
+            "y": 728.14,
+            "color": "#209aaa",
+            "tx": 656.3,
+            "ty": 804.14,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "库克山 /",
+              "Mount Cook"
+            ],
+            "query": "Mount Cook, New Zealand",
+            "geo": {
+              "lat": -43.734,
+              "lng": 170.095
+            },
+            "days": [
+              4
+            ]
+          },
+          {
+            "id": "wanaka",
+            "x": 594.65,
+            "y": 760.37,
+            "color": "#209aaa",
+            "tx": 456.65,
+            "ty": 672.37,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "瓦纳卡 /",
+              "Wanaka"
+            ],
+            "query": "Wanaka, New Zealand",
+            "geo": {
+              "lat": -44.6943,
+              "lng": 169.141
+            },
+            "days": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "id": "wanaka-airport",
+            "x": 750.86,
+            "y": 850.42,
+            "color": "#8865a5",
+            "tx": 828.86,
+            "ty": 926.42,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "瓦纳卡机场 /",
+              "Wanaka Airport"
+            ],
+            "query": "Wanaka Airport, New Zealand",
+            "geo": {
+              "lat": -44.7225,
+              "lng": 169.246
+            },
+            "days": [
+              5
+            ]
+          },
+          {
+            "id": "wanaka-tree",
+            "x": 664.6,
+            "y": 740.86,
+            "color": "#8865a5",
+            "tx": 586.6,
+            "ty": 816.86,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "孤独的树 /",
+              "That Wanaka Tree"
+            ],
+            "query": "That Wanaka Tree, Wanaka, New Zealand",
+            "geo": {
+              "lat": -44.699,
+              "lng": 169.13
+            },
+            "days": [
+              5
+            ]
+          },
+          {
+            "id": "arrowtown",
+            "x": 681.94,
+            "y": 861,
+            "color": "#df6185",
+            "tx": 543.94,
+            "ty": 963,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "箭镇 /",
+              "Arrowtown"
+            ],
+            "query": "Arrowtown, New Zealand",
+            "geo": {
+              "lat": -44.9391,
+              "lng": 168.833
+            },
+            "days": [
+              6
+            ]
+          },
+          {
+            "id": "queenstown",
+            "x": 608.24,
+            "y": 861,
+            "color": "#df6185",
+            "tx": 640.24,
+            "ty": 911,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "皇后镇 /",
+              "Queenstown"
+            ],
+            "query": "Queenstown, New Zealand",
+            "geo": {
+              "lat": -45.0312,
+              "lng": 168.6626
+            },
+            "days": [
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "id": "skyline",
+            "x": 710.78,
+            "y": 796.84,
+            "color": "#397dc1",
+            "tx": 572.78,
+            "ty": 898.84,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "天空缆车 /",
+              "Skyline"
+            ],
+            "query": "Skyline Queenstown, 53 Brecon St",
+            "geo": {
+              "lat": -45.03,
+              "lng": 168.657
+            },
+            "days": [
+              7
+            ]
+          },
+          {
+            "id": "zqn",
+            "x": 641.39,
+            "y": 803.38,
+            "color": "#e77e22",
+            "tx": 563.39,
+            "ty": 741.38,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "皇后镇机场 /",
+              "Queenstown Airport"
+            ],
+            "query": "Queenstown Airport, New Zealand",
+            "geo": {
+              "lat": -45.0211,
+              "lng": 168.7392
+            },
+            "days": [
+              8
+            ]
+          },
+          {
+            "id": "akl",
+            "x": 994.29,
+            "y": 214.29,
+            "color": "#618344",
+            "tx": 1072.29,
+            "ty": 152.29,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "奥克兰 /",
+              "Auckland"
+            ],
+            "query": "Auckland, New Zealand",
+            "geo": {
+              "lat": -36.8485,
+              "lng": 174.7633
+            },
+            "days": [
+              9,
+              11
+            ]
+          },
+          {
+            "id": "hobbiton",
+            "x": 994.35,
+            "y": 286.18,
+            "color": "#618344",
+            "tx": 916.35,
+            "ty": 224.18,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "霍比特人村 /",
+              "Hobbiton"
+            ],
+            "query": "Hobbiton Movie Set, Matamata",
+            "geo": {
+              "lat": -37.8721,
+              "lng": 175.6828
+            },
+            "days": [
+              9
+            ]
+          },
+          {
+            "id": "rotorua",
+            "x": 1129.34,
+            "y": 323,
+            "color": "#618344",
+            "tx": 991.34,
+            "ty": 425,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "罗托鲁瓦 /",
+              "Rotorua"
+            ],
+            "query": "Rotorua, New Zealand",
+            "geo": {
+              "lat": -38.1368,
+              "lng": 176.2497
+            },
+            "days": [
+              9,
+              10,
+              11
+            ]
+          },
+          {
+            "id": "waiotapu",
+            "x": 1079.68,
+            "y": 374.37,
+            "color": "#209aaa",
+            "tx": 1111.68,
+            "ty": 424.37,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "怀奥塔普 /",
+              "Wai-O-Tapu"
+            ],
+            "query": "Wai-O-Tapu Thermal Wonderland, Rotorua",
+            "geo": {
+              "lat": -38.359,
+              "lng": 176.369
+            },
+            "days": [
+              10
+            ]
+          },
+          {
+            "id": "blue-spring",
+            "x": 1059.99,
+            "y": 305.37,
+            "color": "#8865a5",
+            "tx": 1091.99,
+            "ty": 273.37,
+            "size": 24,
+            "anchor": "start",
+            "lines": [
+              "蓝泉 /",
+              "Blue Spring"
+            ],
+            "query": "Blue Spring, Leslie Road, Putaruru",
+            "geo": {
+              "lat": -38.033,
+              "lng": 175.783
+            },
+            "days": [
+              11
+            ]
+          },
+          {
+            "id": "waitomo",
+            "x": 1008.65,
+            "y": 355.47,
+            "color": "#8865a5",
+            "tx": 976.65,
+            "ty": 323.47,
+            "size": 24,
+            "anchor": "end",
+            "lines": [
+              "怀托摩 /",
+              "Waitomo"
+            ],
+            "query": "Waitomo Caves, New Zealand",
+            "geo": {
+              "lat": -38.261,
+              "lng": 175.099
+            },
+            "days": [
+              11
+            ]
+          }
+        ],
+        "overviewPlaceIds": [
+          "chc",
+          "kaikoura",
+          "tekapo",
+          "mt-cook",
+          "wanaka",
+          "arrowtown",
+          "queenstown",
+          "akl",
+          "hobbiton",
+          "rotorua"
+        ],
+        "dailyLayouts": {
+          "1": {
+            "places": [
+              "chc-airport",
+              "chc"
+            ],
+            "labels": {
+              "chc-airport": {
+                "x": 836.74,
+                "y": 655.43,
+                "anchor": "end"
+              },
+              "chc": {
+                "x": 991.44,
+                "y": 679.5,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d1-3"
+                ],
+                "x": 891.09,
+                "y": 714.46
+              }
+            ]
+          },
+          "2": {
+            "places": [
+              "chc",
+              "kaikoura"
+            ],
+            "labels": {
+              "chc": {
+                "x": 991.44,
+                "y": 679.5,
+                "anchor": "start"
+              },
+              "kaikoura": {
+                "x": 1015.93,
+                "y": 574.48,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d2-1"
+                ],
+                "x": 925.68,
+                "y": 688.99
+              }
+            ]
+          },
+          "3": {
+            "places": [
+              "chc",
+              "geraldine",
+              "tekapo"
+            ],
+            "labels": {
+              "chc": {
+                "x": 991.44,
+                "y": 679.5,
+                "anchor": "start"
+              },
+              "geraldine": {
+                "x": 982.42,
+                "y": 861.59,
+                "anchor": "start"
+              },
+              "tekapo": {
+                "x": 766,
+                "y": 673.68,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d3-1"
+                ],
+                "x": 878.93,
+                "y": 750.55
+              },
+              {
+                "items": [
+                  "d3-1"
+                ],
+                "x": 821.21,
+                "y": 732.63
+              }
+            ]
+          },
+          "4": {
+            "places": [
+              "tekapo",
+              "pukaki",
+              "mt-cook",
+              "wanaka"
+            ],
+            "labels": {
+              "tekapo": {
+                "x": 766,
+                "y": 673.68,
+                "anchor": "end"
+              },
+              "pukaki": {
+                "x": 810.91,
+                "y": 832.2,
+                "anchor": "start"
+              },
+              "mt-cook": {
+                "x": 656.3,
+                "y": 804.14,
+                "anchor": "end"
+              },
+              "wanaka": {
+                "x": 456.65,
+                "y": 672.37,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d4-1"
+                ],
+                "x": 788.45,
+                "y": 743.94
+              },
+              {
+                "items": [
+                  "d4-3"
+                ],
+                "x": 756.61,
+                "y": 755.17
+              },
+              {
+                "items": [
+                  "d4-5"
+                ],
+                "x": 664.47,
+                "y": 744.25
+              }
+            ]
+          },
+          "5": {
+            "places": [
+              "wanaka",
+              "wanaka-airport",
+              "wanaka-tree"
+            ],
+            "labels": {
+              "wanaka": {
+                "x": 456.65,
+                "y": 672.37,
+                "anchor": "end"
+              },
+              "wanaka-airport": {
+                "x": 828.86,
+                "y": 926.42,
+                "anchor": "start"
+              },
+              "wanaka-tree": {
+                "x": 586.6,
+                "y": 816.86,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d5-2"
+                ],
+                "x": 672.75,
+                "y": 805.39
+              },
+              {
+                "items": [
+                  "d5-6"
+                ],
+                "x": 707.73,
+                "y": 795.64
+              }
+            ]
+          },
+          "6": {
+            "places": [
+              "wanaka",
+              "arrowtown",
+              "queenstown"
+            ],
+            "labels": {
+              "wanaka": {
+                "x": 456.65,
+                "y": 672.37,
+                "anchor": "end"
+              },
+              "arrowtown": {
+                "x": 543.94,
+                "y": 963,
+                "anchor": "end"
+              },
+              "queenstown": {
+                "x": 640.24,
+                "y": 911,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d6-1"
+                ],
+                "x": 638.3,
+                "y": 810.68
+              },
+              {
+                "items": [
+                  "d6-5"
+                ],
+                "x": 645.09,
+                "y": 861
+              }
+            ]
+          },
+          "7": {
+            "places": [
+              "queenstown",
+              "skyline"
+            ],
+            "labels": {
+              "queenstown": {
+                "x": 640.24,
+                "y": 911,
+                "anchor": "start"
+              },
+              "skyline": {
+                "x": 572.78,
+                "y": 898.84,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d7-5"
+                ],
+                "x": 659.51,
+                "y": 828.92
+              }
+            ]
+          },
+          "8": {
+            "places": [
+              "queenstown",
+              "zqn"
+            ],
+            "labels": {
+              "queenstown": {
+                "x": 640.24,
+                "y": 911,
+                "anchor": "start"
+              },
+              "zqn": {
+                "x": 563.39,
+                "y": 741.38,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d8-5"
+                ],
+                "x": 624.82,
+                "y": 832.19
+              }
+            ]
+          },
+          "9": {
+            "places": [
+              "akl",
+              "hobbiton",
+              "rotorua"
+            ],
+            "labels": {
+              "akl": {
+                "x": 1072.29,
+                "y": 152.29,
+                "anchor": "start"
+              },
+              "hobbiton": {
+                "x": 916.35,
+                "y": 224.18,
+                "anchor": "end"
+              },
+              "rotorua": {
+                "x": 991.34,
+                "y": 425,
+                "anchor": "end"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d9-3"
+                ],
+                "x": 994.32,
+                "y": 250.24
+              },
+              {
+                "items": [
+                  "d9-5"
+                ],
+                "x": 1061.85,
+                "y": 304.59
+              }
+            ]
+          },
+          "10": {
+            "places": [
+              "rotorua",
+              "waiotapu"
+            ],
+            "labels": {
+              "rotorua": {
+                "x": 991.34,
+                "y": 425,
+                "anchor": "end"
+              },
+              "waiotapu": {
+                "x": 1111.68,
+                "y": 424.37,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d10-1"
+                ],
+                "x": 1104.51,
+                "y": 348.69
+              }
+            ]
+          },
+          "11": {
+            "places": [
+              "rotorua",
+              "blue-spring",
+              "waitomo",
+              "akl"
+            ],
+            "labels": {
+              "rotorua": {
+                "x": 991.34,
+                "y": 425,
+                "anchor": "end"
+              },
+              "blue-spring": {
+                "x": 1091.99,
+                "y": 273.37,
+                "anchor": "start"
+              },
+              "waitomo": {
+                "x": 976.65,
+                "y": 323.47,
+                "anchor": "end"
+              },
+              "akl": {
+                "x": 1072.29,
+                "y": 152.29,
+                "anchor": "start"
+              }
+            },
+            "transport": [
+              {
+                "items": [
+                  "d11-1"
+                ],
+                "x": 1094.66,
+                "y": 314.19
+              },
+              {
+                "items": [
+                  "d11-4"
+                ],
+                "x": 1034.32,
+                "y": 330.42
+              },
+              {
+                "items": [
+                  "d11-7"
+                ],
+                "x": 1001.47,
+                "y": 284.88
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}
